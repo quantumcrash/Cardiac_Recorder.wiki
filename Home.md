@@ -51,7 +51,7 @@ Here is the details of the application.
 # Important links
 <ul>
   <li><a href="" target="_blank">UML diagram</a></li>
-  <li><a href="" target="_blank">Work distribution</a></li>
+  <li><a href="https://github.com/Abrar068/Cardiac_Recorder/assets/118282721/7d1135d8-f3d6-4f8d-8336-5baa4f2b1a67" target="_blank">Work distribution</a></li>
   <li><a href="">Javadoc</a></li>
 </ul>
 
