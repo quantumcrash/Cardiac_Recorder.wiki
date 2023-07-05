@@ -51,7 +51,6 @@ Here is the details of the application.
 # Important links
 <ul>
   <li><a href="" target="_blank">UML diagram</a></li>
-  <li><a href="" target="_blank">Story Boarding</a></li>
   <li><a href="" target="_blank">Work distribution</a></li>
   <li><a href="">Javadoc</a></li>
 </ul>
