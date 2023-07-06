@@ -52,7 +52,7 @@ Here is the details of the application.
 <ul>
   <li><a href="https://github.com/Abrar068/Cardiac_Recorder/assets/127919511/69ce4869-dade-443b-86cd-1a5cfefba9f3" target="_blank">UML diagram</a></li>
   <li><a href="https://github.com/Abrar068/Cardiac_Recorder/assets/118282721/e09a7094-3755-4b36-bf31-7b2f67b59b6c" target="_blank">Work distribution</a></li>
-  <li><a href="">Javadoc</a></li>
+  <li><a href="https://rawcdn.githack.com/Abrar068/Cardiac_Recorder/1d4f32b05d6430b5a0d777485f9dd6ee71fc81ac/javadoc/index.html">Javadoc</a></li>
 </ul>
 
 # Final project video
