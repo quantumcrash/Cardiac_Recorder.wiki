@@ -12,7 +12,7 @@ Here is the details of the application.
   </tr>
   <tr> 
     <td>Syed Nafisur Rahman Shuvro</td>
-    <td>Minhazur Rahman</td>
+    <td>Minhazur Rahman Abrar</td>
   </tr>
   <tr> 
     <td>Roll: 1907064</td>
@@ -51,7 +51,7 @@ Here is the details of the application.
 # Important links
 <ul>
   <li><a href="https://github.com/Abrar068/Cardiac_Recorder/assets/127919511/69ce4869-dade-443b-86cd-1a5cfefba9f3" target="_blank">UML diagram</a></li>
-  <li><a href="https://github.com/Abrar068/Cardiac_Recorder/assets/118282721/7d1135d8-f3d6-4f8d-8336-5baa4f2b1a67" target="_blank">Work distribution</a></li>
+  <li><a href="https://github.com/Abrar068/Cardiac_Recorder/assets/118282721/e09a7094-3755-4b36-bf31-7b2f67b59b6c" target="_blank">Work distribution</a></li>
   <li><a href="">Javadoc</a></li>
 </ul>
 
