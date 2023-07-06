@@ -20,7 +20,7 @@ Here is the details of the application.
   </tr>
   <tr> 
     <td>Github account: <a href="https://github.com/nafisur-shuvro-64">Syed Nafisur Rahman Shuvro</a></td>
-    <td>Github account: <a href="https://github.com/Alastor7676">Minhazur Rahman</a></td>
+    <td>Github account: <a href="https://github.com/Alastor7676">Minhazur Rahman Abrar</a></td>
   </tr>
 </table>
 
