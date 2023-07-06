@@ -57,11 +57,11 @@ Here is the details of the application.
 
 # Final project video
 <ul>
-  <li><a href="">Final project video</a></li>
+  <li><a href="https://drive.google.com/file/d/1_SCas-0ZOHiG1hpxRDEqgxsHch-oYKmV/view?usp=drive_link">Final project video</a></li>
 </ul>
 
 # Testing video
 <ul>
-  <li><a href="" target="_blank">Ui testing video</a></li>
-  <li><a href="">Unit testing video</a></li>
+  <li><a href="https://drive.google.com/file/d/17pKjuiAL1Ztu8ZVkzziItzSOeTfNA1Fk/view?usp=sharing" target="_blank">Ui testing video</a></li>
+  <li><a href="https://drive.google.com/file/d/1eoaz-eRFGzNo1QSD2nKJaKbHnPRCv598/view?usp=drive_link">Unit testing video</a></li>
 </ul>
